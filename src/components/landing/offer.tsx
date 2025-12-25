@@ -17,11 +17,13 @@ export default function Offer() {
                 Everything you need for a life-changing transformation is right
                 here. Commit to yourself today.
               </p>
-              <div className="mt-6">
+              <div className="mt-6 flex items-baseline gap-2">
                 <span className="text-4xl font-bold text-primary font-headline">
-                  ₹1499
+                  ₹299
                 </span>
-                <span className="ml-2 text-muted-foreground">/ one-time</span>
+                <span className="text-2xl font-medium text-muted-foreground line-through">
+                  ₹599
+                </span>
               </div>
               <p className="mt-2 font-semibold">What&apos;s included:</p>
               <ul className="mt-4 space-y-2">

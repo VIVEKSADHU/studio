@@ -29,8 +29,9 @@ export default function Hero() {
                 Get Instant Access
               </a>
             </Button>
-            <p className="mt-2 text-sm font-semibold text-primary">
-              ₹1499 One-Time Payment for a Limited Time
+            <p className="mt-2 text-sm font-semibold">
+              <span className="line-through text-muted-foreground">₹599</span>
+              <span className="text-primary ml-2">₹299 One-Time Payment for a Limited Time</span>
             </p>
           </div>
           <div className="mt-12 w-full max-w-4xl">
