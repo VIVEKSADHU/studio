@@ -19,10 +19,10 @@ export default function Offer() {
               </p>
               <div className="mt-6 flex items-baseline gap-2">
                 <span className="text-4xl font-bold text-primary font-headline">
-                  ₹299
+                  Rs 299
                 </span>
                 <span className="text-2xl font-medium text-muted-foreground line-through">
-                  ₹599
+                  Rs 599
                 </span>
               </div>
               <p className="mt-2 font-semibold">What's included:</p>
