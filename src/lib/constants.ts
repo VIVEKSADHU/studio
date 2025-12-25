@@ -14,10 +14,10 @@ export const PAYMENT_URL =
   "https://superprofile.bio/vp/6-months-transformation-plan-guide";
 
 export const NAV_LINKS = [
-  { href: "/", label: "Home" },
-  { href: "/generate-plan", label: "Workout Generator" },
-  { href: "/progress", label: "Track Progress" },
-  { href: "/submit-testimonial", label: "Share Your Story" },
+    { href: "/", label: "Home" },
+    { href: "#about", label: "About" },
+    { href: "#offer", label: "Offer" },
+    { href: "#faq", label: "FAQ" },
 ];
 
 export const PROBLEMS = [

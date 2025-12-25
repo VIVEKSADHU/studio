@@ -31,11 +31,6 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex flex-1 items-center justify-end gap-4">
-          <Button asChild className="hidden md:inline-flex" variant="ghost">
-            <a href={PAYMENT_URL} target="_blank" rel="noopener noreferrer">
-              Log In
-            </a>
-          </Button>
           <Button asChild>
             <a href={PAYMENT_URL} target="_blank" rel="noopener noreferrer">
               Get Your Plan
@@ -65,11 +60,6 @@ export default function Header() {
                 {link.label}
               </Link>
             ))}
-            <Button asChild className="w-full" variant="outline">
-              <a href={PAYMENT_URL} target="_blank" rel="noopener noreferrer">
-                Log In
-              </a>
-            </Button>
           </div>
         </div>
       )}
