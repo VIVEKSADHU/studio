@@ -7,6 +7,7 @@ export default function Transformations() {
     PlaceHolderImages.find((img) => img.id === "transformation-1"),
     PlaceHolderImages.find((img) => img.id === "transformation-2"),
     PlaceHolderImages.find((img) => img.id === "transformation-3"),
+    PlaceHolderImages.find((img) => img.id === "transformation-4"),
   ].filter(Boolean);
 
   return (
@@ -21,7 +22,7 @@ export default function Transformations() {
             Your transformation is next.
           </p>
         </div>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {transformationImages.map((image) =>
             image ? (
               <Card key={image.id} className="overflow-hidden">

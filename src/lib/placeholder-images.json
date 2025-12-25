@@ -33,7 +33,7 @@
     {
       "id": "progress-chart-placeholder",
       "description": "A placeholder image of a chart showing progress over time.",
-      "imageUrl": "https://images.unsplash.com/photo-1634117622592-114e3024ff27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGFydCUyMGdyYXBofGVufDB8fHx8MTc2NjU2MTIzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1634117622592-114e3024ff27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGFydCUyMGdyYXBofGVufDB8fHx8MTc2NjU2MTIzMHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "chart graph"
     },
     {
@@ -53,6 +53,12 @@
       "description": "Woman showing her fitness results after a program.",
       "imageUrl": "https://res.cloudinary.com/dmwghrxqt/image/upload/v1766660164/download_1_cxxesv.jpg",
       "imageHint": "body transformation"
+    },
+    {
+      "id": "transformation-4",
+      "description": "Inspiring before and after weight loss transformation.",
+      "imageUrl": "https://res.cloudinary.com/dmwghrxqt/image/upload/v1766660496/Inspiring_Before_After_Weight_Loss_Transformation_Woman_Loses_Belly_Fat_Tones_Body_chczbi.jpg",
+      "imageHint": "weight loss"
     }
   ]
 }
