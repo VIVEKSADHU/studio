@@ -33,9 +33,9 @@ export default function Hero() {
             This is the 6-Month Transformation You've Been Searching For.
           </p>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
-            Stop wasting time on generic plans that don't work. This is your
-            final stop. A proven system designed for women to sculpt the body
-            of their dreams. Are you ready for the change?
+            Stop wasting time on generic plans that don&apos;t work. Specifically
+            designed for women aged 25-45, this is your final stop. A proven
+            system to sculpt the body of your dreams. Are you ready?
           </p>
           <div className="mt-8">
             <Button

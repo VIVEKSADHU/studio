@@ -8,8 +8,9 @@ import Footer from "@/components/layout/footer";
 export const metadata: Metadata = {
   title: "Superwomen - 6-Month Transformation for Women",
   description:
-    "Unleash your inner strength with Superwomen. Designed for women ready to commit to a life-changing journey.",
-  keywords: "fitness, transformation, women workout, superwomen, 6 month plan",
+    "Unleash your inner strength with Superwomen. The ultimate 6-month transformation for women aged 25-45 ready for a life-changing journey.",
+  keywords:
+    "fitness, transformation, women workout, superwomen, 6 month plan, women 25-45",
 };
 
 export default function RootLayout({

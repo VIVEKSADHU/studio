@@ -20,11 +20,11 @@ export default function Credibility() {
             </h2>
             <p className="text-lg text-muted-foreground">
               Superwomen was born from a simple belief: every woman deserves a
-              fitness journey that understands her unique body and goals.
-              We&apos;re a team of passionate fitness experts and technologists
-              dedicated to making effective, personalized fitness accessible to
-              all. Our mission is to empower you to build strength and
-              confidence from the inside out.
+              fitness journey that understands her unique body and goals. We are a
+              team of passionate fitness experts and technologists dedicated to
+              making effective, personalized fitness accessible to all women,
+              with a special focus on those aged 25-45. Our mission is to
+              empower you to build strength and confidence from the inside out.
             </p>
             <div className="mt-8 grid grid-cols-3 gap-4">
               {metrics.map((metric) => (
