@@ -18,10 +18,10 @@ export default function Offer() {
                 here. Commit to yourself today.
               </p>
               <div className="mt-6 flex items-baseline gap-2">
-                <span className="text-4xl font-bold text-primary font-headline">
+                <span className="text-5xl font-bold text-primary font-headline">
                   Rs 299
                 </span>
-                <span className="text-2xl font-medium text-muted-foreground line-through">
+                <span className="text-3xl font-medium text-muted-foreground line-through">
                   Rs 599
                 </span>
               </div>
@@ -43,9 +43,9 @@ export default function Offer() {
                 This is more than a plan; it's an investment in your health,
                 confidence, and future.
               </p>
-              <Button size="lg" asChild className="mt-6 w-full bg-accent text-accent-foreground hover:bg-accent/90">
+              <Button size="lg" asChild className="mt-6 w-full bg-accent text-accent-foreground hover:bg-accent/90 text-lg font-bold py-6">
                 <a href={PAYMENT_URL} target="_blank" rel="noopener noreferrer">
-                  Start My Transformation Now
+                  Get Instant Access Now
                 </a>
               </Button>
               <p className="mt-2 text-center text-sm text-muted-foreground">

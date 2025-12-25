@@ -41,21 +41,21 @@ export default function Hero() {
             <Button
               size="lg"
               asChild
-              className="bg-accent text-accent-foreground hover:bg-accent/90"
+              className="bg-accent text-accent-foreground hover:bg-accent/90 text-xl font-bold py-8 px-10"
             >
               <a href={PAYMENT_URL} target="_blank" rel="noopener noreferrer">
-                Yes! Start My Transformation!
+                Start My Transformation NOW!
               </a>
             </Button>
-            <p className="mt-2 text-sm font-semibold">
-              <span className="line-through text-muted-foreground">
+            <p className="mt-4 text-lg font-semibold">
+              <span className="line-through text-muted-foreground text-xl">
                 Rs 599
               </span>
-              <span className="text-primary ml-2">
+              <span className="text-primary ml-2 text-3xl font-bold">
                 Rs 299 One-Time Payment
               </span>
             </p>
-            <p className="mt-2 text-sm font-bold text-accent animate-pulse">
+            <p className="mt-2 text-base font-bold text-accent animate-pulse">
               50% OFF! Last 7 Spots at This Price!
             </p>
           </div>
