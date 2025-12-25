@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-woman-exercising",
-      "description": "A woman exercising with determination, embodying the spirit of transformation.",
-      "imageUrl": "https://images.unsplash.com/photo-1580058572462-98e2c0e0e2f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBleGVyY2lzaW5nfGVufDB8fHx8MTc2NjY1ODUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "woman exercising"
+      "description": "A woman reading an ebook, representing personal growth and learning.",
+      "imageUrl": "https://images.unsplash.com/photo-1519682337058-22a1a2b5a6b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHJlYWRpbmd8ZW58MHx8fHwxNzA3OTI2NTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman reading"
     },
     {
       "id": "about-us-image",
