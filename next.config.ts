@@ -28,6 +28,12 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'picasso.cosmofeed.com',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
 };
