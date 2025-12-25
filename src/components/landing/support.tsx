@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Phone, MessageCircle } from "lucide-react";
+import { Mail, MessageCircle } from "lucide-react";
 
 export default function Support() {
   return (
@@ -15,9 +15,9 @@ export default function Support() {
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button size="lg" asChild>
-              <a href="tel:+1234567890">
-                <Phone className="mr-2 h-5 w-5" />
-                Call Us
+              <a href="mailto:thewhitelabelworks@gmail.com">
+                <Mail className="mr-2 h-5 w-5" />
+                Email Us
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
