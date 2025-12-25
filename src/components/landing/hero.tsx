@@ -12,7 +12,21 @@ export default function Hero() {
     <section className="relative w-full overflow-hidden py-20 md:py-32">
       <div className="container z-10">
         <div className="flex flex-col items-center text-center">
-          <h1 className="font-headline text-4xl font-bold tracking-tighter text-primary sm:text-5xl md:text-6xl lg:text-7xl">
+          <div className="w-full max-w-4xl">
+            {heroImage && (
+              <div className="relative aspect-video w-full overflow-hidden rounded-2xl border-4 border-secondary shadow-2xl">
+                <Image
+                  src={heroImage.imageUrl}
+                  alt={heroImage.description}
+                  fill
+                  className="object-cover"
+                  data-ai-hint={heroImage.imageHint}
+                  priority
+                />
+              </div>
+            )}
+          </div>
+          <h1 className="mt-12 font-headline text-4xl font-bold tracking-tighter text-primary sm:text-5xl md:text-6xl lg:text-7xl">
             Superwomen
           </h1>
           <p className="mt-4 text-lg font-medium md:text-xl">
@@ -36,20 +50,6 @@ export default function Hero() {
             <p className="mt-2 text-sm font-bold text-accent animate-pulse">
               Limited Time Offer! Only a few spots left.
             </p>
-          </div>
-          <div className="mt-12 w-full max-w-4xl">
-            {heroImage && (
-              <div className="relative aspect-video w-full overflow-hidden rounded-2xl border-4 border-secondary shadow-2xl">
-                <Image
-                  src={heroImage.imageUrl}
-                  alt={heroImage.description}
-                  fill
-                  className="object-cover"
-                  data-ai-hint={heroImage.imageHint}
-                  priority
-                />
-              </div>
-            )}
           </div>
         </div>
       </div>
