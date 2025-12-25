@@ -31,7 +31,10 @@ export default function Hero() {
             </Button>
             <p className="mt-2 text-sm font-semibold">
               <span className="line-through text-muted-foreground">Rs 599</span>
-              <span className="text-primary ml-2">Rs 299 One-Time Payment for a Limited Time</span>
+              <span className="text-primary ml-2">Rs 299 One-Time Payment</span>
+            </p>
+            <p className="mt-2 text-sm font-bold text-accent animate-pulse">
+              Limited Time Offer! Only a few spots left.
             </p>
           </div>
           <div className="mt-12 w-full max-w-4xl">
