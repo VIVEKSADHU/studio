@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Mail, MessageCircle } from "lucide-react";
+import { Mail } from "lucide-react";
 
 export default function Support() {
   return (
@@ -18,12 +18,6 @@ export default function Support() {
               <a href="mailto:thewhitelabelworks@gmail.com">
                 <Mail className="mr-2 h-5 w-5" />
                 Email Us
-              </a>
-            </Button>
-            <Button size="lg" variant="outline" asChild>
-              <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">
-                <MessageCircle className="mr-2 h-5 w-5" />
-                Chat on WhatsApp
               </a>
             </Button>
           </div>
