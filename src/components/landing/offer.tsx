@@ -25,7 +25,7 @@ export default function Offer() {
                   ₹599
                 </span>
               </div>
-              <p className="mt-2 font-semibold">What&apos;s included:</p>
+              <p className="mt-2 font-semibold">What's included:</p>
               <ul className="mt-4 space-y-2">
                 {BONUSES.map((bonus, index) => (
                   <li key={index} className="flex items-start gap-2">
