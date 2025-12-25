@@ -27,28 +27,36 @@ export default function Hero() {
             )}
           </div>
           <h1 className="mt-12 font-headline text-4xl font-bold tracking-tighter text-primary sm:text-5xl md:text-6xl lg:text-7xl">
-            Superwomen
+            Unlock Your Superwoman Body
           </h1>
           <p className="mt-4 text-lg font-medium md:text-xl">
-            Transform Your Body in 6 Months
+            This is the 6-Month Transformation You've Been Searching For.
           </p>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
-            Stop feeling lost and start seeing real results. Our plan is
-            designed for women ready to commit to a life-changing journey,
-            silently and powerfully.
+            Stop wasting time on generic plans that don't work. This is your
+            final stop. A proven system designed for women to sculpt the body
+            of their dreams. Are you ready for the change?
           </p>
           <div className="mt-8">
-            <Button size="lg" asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
+            <Button
+              size="lg"
+              asChild
+              className="bg-accent text-accent-foreground hover:bg-accent/90"
+            >
               <a href={PAYMENT_URL} target="_blank" rel="noopener noreferrer">
-                Get Instant Access
+                Yes! Start My Transformation!
               </a>
             </Button>
             <p className="mt-2 text-sm font-semibold">
-              <span className="line-through text-muted-foreground">Rs 599</span>
-              <span className="text-primary ml-2">Rs 299 One-Time Payment</span>
+              <span className="line-through text-muted-foreground">
+                Rs 599
+              </span>
+              <span className="text-primary ml-2">
+                Rs 299 One-Time Payment
+              </span>
             </p>
             <p className="mt-2 text-sm font-bold text-accent animate-pulse">
-              Limited Time Offer! Only a few spots left.
+              50% OFF! Last 7 Spots at This Price!
             </p>
           </div>
         </div>
