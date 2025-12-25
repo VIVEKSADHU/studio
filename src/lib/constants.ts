@@ -100,9 +100,10 @@ export const PROCESS_STEPS = [
 ];
 
 export const BONUSES = [
+  "Free Diet Plan & Workout Planner (Worth Rs 499)",
   "Exclusive Access to our Private Community Forum.",
-  "The 'Mindful Eating' Digital Recipe Book (value Rs 499).",
-  "A 30-day Mindset & Motivation Journal (value Rs 299).",
+  "The 'Mindful Eating' Digital Recipe Book.",
+  "A 30-day Mindset & Motivation Journal.",
   "Lifetime access to all future program updates.",
 ];
 
