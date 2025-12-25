@@ -35,6 +35,24 @@
       "description": "A placeholder image of a chart showing progress over time.",
       "imageUrl": "https://images.unsplash.com/photo-1634117622592-114e3024ff27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGFydCUyMGdyYXBofGVufDB8fHx8MTc2NjU2MTIzMHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "chart graph"
+    },
+    {
+      "id": "transformation-1",
+      "description": "Before and after fitness transformation picture of a woman.",
+      "imageUrl": "https://res.cloudinary.com/dmwghrxqt/image/upload/v1766660162/Amazing_transformation_r5ve27.jpg",
+      "imageHint": "fitness transformation"
+    },
+    {
+      "id": "transformation-2",
+      "description": "Side by side comparison of a woman's fitness journey.",
+      "imageUrl": "https://res.cloudinary.com/dmwghrxqt/image/upload/v1766660163/download_2_t1si2b.jpg",
+      "imageHint": "fitness progress"
+    },
+    {
+      "id": "transformation-3",
+      "description": "Woman showing her fitness results after a program.",
+      "imageUrl": "https://res.cloudinary.com/dmwghrxqt/image/upload/v1766660164/download_1_cxxesv.jpg",
+      "imageHint": "body transformation"
     }
   ]
 }

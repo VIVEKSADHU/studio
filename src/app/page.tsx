@@ -4,6 +4,7 @@ import Solution from "@/components/landing/solution";
 import Credibility from "@/components/landing/credibility";
 import Partners from "@/components/landing/partners";
 import Testimonials from "@/components/landing/testimonials";
+import Transformations from "@/components/landing/transformations";
 import WhyUs from "@/components/landing/why-us";
 import Process from "@/components/landing/process";
 import Support from "@/components/landing/support";
@@ -19,6 +20,7 @@ export default function Home() {
       <Credibility />
       <Partners />
       <Testimonials />
+      <Transformations />
       <WhyUs />
       <Process />
       <Offer />
