@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-woman-exercising",
+      "description": "A woman exercising with determination, embodying the spirit of transformation.",
+      "imageUrl": "https://images.unsplash.com/photo-1580058572462-98e2c0e0e2f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBleGVyY2lzaW5nfGVufDB8fHx8MTc2NjY1ODUwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman exercising"
+    },
+    {
+      "id": "about-us-image",
+      "description": "The founding team or a symbolic image representing the brand's mission.",
+      "imageUrl": "https://images.unsplash.com/photo-1746003625471-8785a7d19d78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVhbSUyMGZpdG5lc3N8ZW58MHx8fHwxNzY2NjU4NTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team fitness"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Profile picture for Sarah L., a satisfied customer.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY2NTg3MDk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Profile picture for Jessica M., a satisfied customer.",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NjY1MjE4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Profile picture for Emily R., a satisfied customer.",
+      "imageUrl": "https://images.unsplash.com/photo-1628985672317-4d977989b96e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBoYXBweXxlbnwwfHx8fDE3NjY1ODUwMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman happy"
+    },
+    {
+      "id": "progress-chart-placeholder",
+      "description": "A placeholder image of a chart showing progress over time.",
+      "imageUrl": "https://images.unsplash.com/photo-1634117622592-114e3024ff27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGFydCUyMGdyYXBofGVufDB8fHx8MTc2NjU2MTIzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chart graph"
+    }
+  ]
 }

@@ -1,0 +1,54 @@
+import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { PAYMENT_URL } from "@/lib/constants";
+
+export default function Hero() {
+  const heroImage = PlaceHolderImages.find(
+    (img) => img.id === "hero-woman-exercising"
+  );
+
+  return (
+    <section className="relative w-full overflow-hidden py-20 md:py-32">
+      <div className="container z-10">
+        <div className="flex flex-col items-center text-center">
+          <h1 className="font-headline text-4xl font-bold tracking-tighter text-primary sm:text-5xl md:text-6xl lg:text-7xl">
+            SilentSculpt
+          </h1>
+          <p className="mt-4 text-lg font-medium md:text-xl">
+            Transform Your Body in 6 Months
+          </p>
+          <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
+            Stop feeling lost and start seeing real results. Our plan is
+            designed for women ready to commit to a life-changing journey,
+            silently and powerfully.
+          </p>
+          <div className="mt-8">
+            <Button size="lg" asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
+              <a href={PAYMENT_URL} target="_blank" rel="noopener noreferrer">
+                Get Instant Access
+              </a>
+            </Button>
+            <p className="mt-2 text-sm font-semibold text-primary">
+              ₹1499 One-Time Payment for a Limited Time
+            </p>
+          </div>
+          <div className="mt-12 w-full max-w-4xl">
+            {heroImage && (
+              <div className="relative aspect-video w-full overflow-hidden rounded-2xl border-4 border-secondary shadow-2xl">
+                <Image
+                  src={heroImage.imageUrl}
+                  alt={heroImage.description}
+                  fill
+                  className="object-cover"
+                  data-ai-hint={heroImage.imageHint}
+                  priority
+                />
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
