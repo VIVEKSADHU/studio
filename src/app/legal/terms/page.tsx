@@ -8,7 +8,7 @@ export default function TermsOfServicePage() {
           </p>
           <h2 className="font-headline">User Agreement</h2>
           <p>
-            By accessing or using the SilentSculpt service, you agree to be bound by these terms.
+            By accessing or using the Superwomen service, you agree to be bound by these terms.
           </p>
           <h2 className="font-headline">User Responsibilities</h2>
           <p>

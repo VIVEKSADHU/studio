@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage() {
         <div className="prose mx-auto">
           <h1 className="font-headline">Privacy Policy</h1>
           <p>
-            Welcome to SilentSculpt&apos;s Privacy Policy page. This is a placeholder. A complete privacy policy is essential for any live website. It should detail the types of personal information you collect, how you use it, and the measures you take to protect it.
+            Welcome to Superwomen&apos;s Privacy Policy page. This is a placeholder. A complete privacy policy is essential for any live website. It should detail the types of personal information you collect, how you use it, and the measures you take to protect it.
           </p>
           <h2 className="font-headline">Information We Collect</h2>
           <p>

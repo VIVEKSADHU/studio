@@ -13,7 +13,7 @@ export default function Hero() {
       <div className="container z-10">
         <div className="flex flex-col items-center text-center">
           <h1 className="font-headline text-4xl font-bold tracking-tighter text-primary sm:text-5xl md:text-6xl lg:text-7xl">
-            SilentSculpt
+            Superwomen
           </h1>
           <p className="mt-4 text-lg font-medium md:text-xl">
             Transform Your Body in 6 Months

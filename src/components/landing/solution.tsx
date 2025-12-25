@@ -7,7 +7,7 @@ export default function Solution() {
       <div className="container">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">
-            The Solution: The SilentSculpt Plan
+            The Solution: The Superwomen Plan
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
             We cut through the noise with a science-backed, personalized

@@ -60,7 +60,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Priya S.",
     location: "Mumbai, India",
     quote:
-      "SilentSculpt changed my life. I finally saw the results I'd been dreaming of. The personalized plan was a game-changer, and the community kept me going.",
+      "Superwomen changed my life. I finally saw the results I'd been dreaming of. The personalized plan was a game-changer, and the community kept me going.",
   },
   {
     imageId: "testimonial-2",
@@ -74,7 +74,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Sneha P.",
     location: "Bangalore, India",
     quote:
-      "As a busy mom, I needed something flexible and effective. SilentSculpt delivered. I've never felt better in my own skin. Thank you!",
+      "As a busy mom, I needed something flexible and effective. Superwomen delivered. I've never felt better in my own skin. Thank you!",
   },
 ];
 
@@ -125,7 +125,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: "How is this different from other fitness programs?",
-    a: "SilentSculpt focuses on a holistic, personalized, and sustainable transformation specifically for women. Our blend of AI-driven personalization and strong community support sets us apart.",
+    a: "Superwomen focuses on a holistic, personalized, and sustainable transformation specifically for women. Our blend of AI-driven personalization and strong community support sets us apart.",
   },
   {
     q: "Is the payment a one-time fee or a subscription?",

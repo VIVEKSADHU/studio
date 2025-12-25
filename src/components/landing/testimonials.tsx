@@ -21,7 +21,7 @@ export default function Testimonials() {
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
             Real stories from women who have transformed their lives with
-            SilentSculpt.
+            Superwomen.
           </p>
         </div>
         <div className="mt-12 grid gap-8 md:grid-cols-1 lg:grid-cols-3">

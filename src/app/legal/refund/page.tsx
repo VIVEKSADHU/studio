@@ -8,7 +8,7 @@ export default function RefundPolicyPage() {
           </p>
           <h2 className="font-headline">30-Day Money-Back Guarantee</h2>
           <p>
-            We stand behind our program. At SilentSculpt, we offer a 30-day money-back guarantee. If you are not satisfied with the program for any reason within the first 30 days of your purchase, you are eligible for a full refund.
+            We stand behind our program. At Superwomen, we offer a 30-day money-back guarantee. If you are not satisfied with the program for any reason within the first 30 days of your purchase, you are eligible for a full refund.
           </p>
           <h2 className="font-headline">How to Request a Refund</h2>
           <p>

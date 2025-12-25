@@ -27,7 +27,7 @@ export default function WhyUs() {
       <div className="container">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tight md:text-4xl">
-            Why Choose SilentSculpt?
+            Why Choose Superwomen?
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
             In a world of generic fitness advice, we offer a tailored experience

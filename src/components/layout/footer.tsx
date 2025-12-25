@@ -22,7 +22,7 @@ export default function Footer() {
             <Link href="/" className="flex items-center gap-2 font-bold mb-4">
               <Dumbbell className="h-7 w-7 text-primary" />
               <span className="font-headline text-xl font-bold">
-                SilentSculpt
+                Superwomen
               </span>
             </Link>
             <p className="max-w-md text-sm text-muted-foreground">
@@ -76,7 +76,7 @@ export default function Footer() {
               professional before beginning any new fitness or diet regimen.
             </p>
             <p className="mt-4">
-              © {new Date().getFullYear()} SilentSculpt. All Rights Reserved.
+              © {new Date().getFullYear()} Superwomen. All Rights Reserved.
             </p>
           </div>
         </div>

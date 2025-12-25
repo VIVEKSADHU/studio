@@ -19,7 +19,7 @@ export default function Credibility() {
               Who Are We?
             </h2>
             <p className="text-lg text-muted-foreground">
-              SilentSculpt was born from a simple belief: every woman deserves a
+              Superwomen was born from a simple belief: every woman deserves a
               fitness journey that understands her unique body and goals.
               We&apos;re a team of passionate fitness experts and technologists
               dedicated to making effective, personalized fitness accessible to

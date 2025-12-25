@@ -6,10 +6,10 @@ import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
 
 export const metadata: Metadata = {
-  title: "SilentSculpt - 6-Month Transformation for Women",
+  title: "Superwomen - 6-Month Transformation for Women",
   description:
-    "Unleash your inner strength with our silent transformation plan. Designed for women ready to commit to a life-changing journey.",
-  keywords: "fitness, transformation, women workout, silent sculpt, 6 month plan",
+    "Unleash your inner strength with Superwomen. Designed for women ready to commit to a life-changing journey.",
+  keywords: "fitness, transformation, women workout, superwomen, 6 month plan",
 };
 
 export default function RootLayout({
