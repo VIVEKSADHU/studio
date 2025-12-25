@@ -57,22 +57,22 @@ export const FEATURES = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     imageId: "testimonial-1",
-    name: "Sarah L.",
-    location: "New York, USA",
+    name: "Priya S.",
+    location: "Mumbai, India",
     quote:
       "SilentSculpt changed my life. I finally saw the results I'd been dreaming of. The personalized plan was a game-changer, and the community kept me going.",
   },
   {
     imageId: "testimonial-2",
-    name: "Jessica M.",
-    location: "London, UK",
+    name: "Anjali K.",
+    location: "Delhi, India",
     quote:
       "I was skeptical at first, but the 6-month journey was incredible. I'm stronger, more confident, and have built habits that will last a lifetime. Highly recommend!",
   },
   {
     imageId: "testimonial-3",
-    name: "Emily R.",
-    location: "Sydney, Australia",
+    name: "Sneha P.",
+    location: "Bangalore, India",
     quote:
       "As a busy mom, I needed something flexible and effective. SilentSculpt delivered. I've never felt better in my own skin. Thank you!",
   },
@@ -101,8 +101,8 @@ export const PROCESS_STEPS = [
 
 export const BONUSES = [
   "Exclusive Access to our Private Community Forum.",
-  "The 'Mindful Eating' Digital Recipe Book (value ₹499).",
-  "A 30-day Mindset & Motivation Journal (value ₹299).",
+  "The 'Mindful Eating' Digital Recipe Book (value Rs 499).",
+  "A 30-day Mindset & Motivation Journal (value Rs 299).",
   "Lifetime access to all future program updates.",
 ];
 
